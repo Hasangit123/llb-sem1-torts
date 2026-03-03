@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Law of Torts & Consumer Protection Laws — LL.B. Paper IV</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#f8f9fa;color:#222}
+a{color:inherit}
+.header{background:linear-gradient(135deg,#1a1a2e,#16213e,#0f3460);color:#fff;padding:28px 20px;text-align:center}
+.header .sub{font-size:11px;letter-spacing:3px;color:#aaa;margin-bottom:6px}
+.header h1{font-size:22px;font-weight:700;letter-spacing:1px}
+.header h2{font-size:14px;font-weight:400;color:#ccc;margin-top:4px}
+.header .line{margin:12px auto 0;height:2px;width:80px;background:linear-gradient(90deg,transparent,#e0a020,transparent)}
+.header .note{font-size:11px;color:#aaa;margin-top:8px}
+.tabs{display:flex;overflow-x:auto;background:#fff;border-bottom:2px solid #e0e0e0;padding:0 8px}
+.tab{padding:10px 14px;border:none;background:none;cursor:pointer;font-size:12px;font-family:Georgia,serif;white-space:nowrap;border-bottom:3px solid transparent;transition:all .2s}
+.tab.active{font-weight:700;border-bottom-color:var(--uc)}
+.tab:hover{background:#f5f5f5}
+.container{max-width:900px;margin:0 auto;padding:16px 12px}
+.unit-title{color:#fff;border-radius:8px;padding:14px 18px;margin-bottom:14px;font-size:13px;font-weight:700;letter-spacing:.5px}
+.ctrl{display:flex;gap:8px;margin-bottom:12px}
+.ctrl button{font-size:11px;padding:4px 10px;border-radius:4px;cursor:pointer;font-family:Georgia,serif}
+.ctrl .exp{background:#fff;border:1px solid var(--uc);color:var(--uc)}
+.ctrl .col{background:#fff;border:1px solid #bbb;color:#666}
+.section{background:#fff;border-radius:8px;margin-bottom:8px;box-shadow:0 1px 3px rgba(0,0,0,.08);overflow:hidden;border:1px solid #e8e8e8}
+.sec-head{width:100%;display:flex;justify-content:space-between;align-items:center;padding:11px 16px;border:none;background:#fff;cursor:pointer;text-align:left;font-family:Georgia,serif}
+.sec-head:hover{background:#fafafa}
+.sec-head span.title{font-size:13px;font-weight:700}
+.sec-head span.icon{font-size:16px;font-weight:700}
+.sec-body{padding:6px 16px 14px;border-top:1px solid #eee;display:none}
+.sec-body.open{display:block}
+.sec-body p{margin:3px 0;font-size:13px;line-height:1.7}
+.sec-body ul{margin:4px 0 4px 8px}
+.sec-body li{font-size:13px;line-height:1.7;margin:1px 0}
+table.data{width:100%;border-collapse:collapse;font-size:12px;margin:8px 0}
+table.data th{border:1px solid #ddd;padding:6px 10px;background:#f5f5f5;text-align:left}
+table.data td{border:1px solid #ddd;padding:5px 10px}
+table.data tr:nth-child(even) td{background:#fafafa}
+.footer{text-align:center;padding:16px;font-size:11px;color:#aaa;border-top:1px solid #e0e0e0;margin-top:16px}
+.maxim-title{font-size:16px;font-weight:700;color:#5d4037;margin-bottom:12px;padding:14px 18px;background:#efebe9;border-radius:8px}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="sub">LL.B. PAPER IV</div>
+  <h1>LAW OF TORTS</h1>
+  <h2>& Consumer Protection Laws</h2>
+  <div class="line"></div>
+  <div class="note">Complete Combined Notes — All 5 Units | Prepared by Hasan Raza</div>
+</div>
+
+<div class="tabs" id="tabs"></div>
+<div class="container" id="main"></div>
+
+<div class="footer">Law of Torts & Consumer Protection Laws — LL.B. Paper IV | All 5 Units Combined | Prepared by Hasan Raza</div>
+
+<script>
+const UNITS = [
+{title:"UNIT I — Nature, Elements & General Principles", color:"#1a237e", sections:[
+{h:"1. Nature & Definition of Tort", c:`<p><strong>Tort</strong> (Latin: <em>tortum</em> — twisted/crooked) is a <strong>civil wrong</strong> other than breach of contract or trust, remedied by a common law action for <strong>unliquidated damages</strong>.</p>
+<p><strong>Salmond:</strong> "A civil wrong not exclusively breach of contract or trust; remedy = common law action for unliquidated damages."</p>
+<p><strong>Winfield:</strong> "Tortious liability arises from breach of a duty primarily fixed by law; duty towards persons generally; breach redressible by unliquidated damages."</p>
+<p><strong>Limitation Act 1963 s.2(m):</strong> "A civil wrong not exclusively breach of contract or trust."</p>
+<p><strong>Key Characteristics:</strong> Civil wrong | Unliquidated damages (court-determined) | Duty imposed by law | Not breach of contract.</p>`},
+{h:"2. Elements / Essentials of a Tort", c:`<p>Two essentials must coexist:</p>
+<ul><li><strong>Wrongful Act or Omission</strong> — act contrary to legal duty (commission) or failure to perform legal duty (omission).</li>
+<li><strong>Legal Damage (Injuria)</strong> — violation of a legal right, not merely actual loss.</li></ul>
+<p><em>MCD v. Subhagwanti</em> (AIR 1966 SC): Corporation liable for omission — failure to maintain clock tower that collapsed killing people.</p>`},
+{h:"3. Injuria Sine Damno & Damnum Sine Injuria", c:`<p><strong>Injuria Sine Damno</strong> — Legal right violated WITHOUT actual damage → <strong>Actionable per se</strong>.</p>
+<ul><li><em>Ashby v. White (1703)</em>: Wrongful denial of right to vote — actionable even though candidate won.</li>
+<li><em>Bhim Singh v. State of J&K</em>: Illegal detention, fundamental rights violated — Rs. 50,000 exemplary damages.</li>
+<li><em>Bank dishonoring cheque</em>: Account holder can sue bank even without monetary loss.</li></ul>
+<p><strong>Damnum Sine Injuria</strong> — Actual damage WITHOUT violation of legal right → <strong>NOT actionable</strong>.</p>
+<ul><li><em>Gloucester Grammar School Case</em>: Rival school reducing plaintiff's business — no tort.</li>
+<li><em>Chesmore v. Richards</em>: Underground water diverted — defendant exercised own legal right.</li>
+<li><em>Bradford Corp. v. Pickles</em>: Malicious diversion of water — still not liable (lawful act).</li></ul>
+<table class="data"><tr><th>Point</th><th>Injuria Sine Damno</th><th>Damnum Sine Injuria</th></tr>
+<tr><td>Meaning</td><td>Legal right violated, no actual damage</td><td>Actual damage, no legal right violated</td></tr>
+<tr><td>Actionable?</td><td>YES — per se</td><td>NO</td></tr>
+<tr><td>Leading Case</td><td>Ashby v. White</td><td>Gloucester Grammar School</td></tr></table>`},
+{h:"4. Development of Law of Torts", c:`<p><strong>In England:</strong></p>
+<ul><li>Old maxim: <em>Ubi remedium ibi jus</em> — "Where there is a remedy, there is a right." Plaintiff had to fit into a writ (~500 years).</li>
+<li>Judicature Act 1873 — simplified pleadings; focus shifted to facts not writs.</li>
+<li>Modern maxim: <em>Ubi jus ibi remedium</em> — "Where there is a right, there is a remedy." New torts can be created.</li></ul>
+<table class="data"><tr><th>Winfield — "Law of Tort"</th><th>Salmond — "Law of Torts"</th></tr>
+<tr><td>Every unjustified wrong is actionable</td><td>Only specific named torts (pigeon-hole theory)</td></tr>
+<tr><td>Broader, flexible approach</td><td>Narrower, more certain approach</td></tr></table>
+<p><strong>In India:</strong> No codified Tort Act. Courts follow English common law adapted to Indian conditions. Art. 300 — State can sue and be sued.</p>`},
+{h:"5. Tort vs Crime vs Breach of Contract", c:`<table class="data"><tr><th>Point</th><th>Tort</th><th>Crime</th><th>Breach of Contract</th></tr>
+<tr><td>Nature</td><td>Civil wrong</td><td>Public wrong</td><td>Civil wrong</td></tr>
+<tr><td>Parties</td><td>Plaintiff vs Defendant</td><td>State vs Accused</td><td>Contracting parties</td></tr>
+<tr><td>Remedy</td><td>Unliquidated damages</td><td>Imprisonment/fine</td><td>Liquidated damages</td></tr>
+<tr><td>Duty</td><td>Imposed by law</td><td>Imposed by law</td><td>Created by agreement</td></tr>
+<tr><td>Intention</td><td>Not always needed</td><td>Mens rea usually needed</td><td>Irrelevant</td></tr>
+<tr><td>Privity</td><td>Not required</td><td>N/A</td><td>Required</td></tr></table>
+<p><strong>Note:</strong> An act can be BOTH a tort AND a crime — e.g., assault, defamation, nuisance.</p>`},
+{h:"6. General Principles of Liability", c:`<p><strong>Fault:</strong> Falling below standard of conduct expected of a reasonable person.</p>
+<p><strong>Wrongful Intent:</strong> Deliberate purpose to cause harm. Every person presumed to intend natural consequences of acts.</p>
+<ul><li><em>Guille v. Swan (Balloon Case)</em>: Liable for natural consequences whether contemplated or not.</li>
+<li><em>Scott v. Shepherd (Squib Case)</em>: Original thrower liable through chain of causation.</li></ul>
+<p><strong>Malice:</strong> <em>Malice in Fact</em> (actual ill-will/spite) vs <em>Malice in Law</em> (wrongful act done intentionally without just cause).</p>
+<ul><li><em>Allen v. Flood; Moghul Steamship v. McGregor</em>: Malice does NOT convert lawful acts into torts.</li></ul>
+<p><strong>Negligence:</strong> Breach of legal duty of care causing damage. Elements: (1) Duty of care (2) Breach (3) Causation (4) Damage.</p>
+<p><strong>Strict Liability — Rylands v. Fletcher (1868):</strong> Non-natural use of land + dangerous thing + escape → liable without fault.</p>
+<ul><li>Exceptions: Act of God | Third party act | Consent of plaintiff | Plaintiff's own fault | Statutory authority.</li></ul>
+<p><strong>Absolute Liability — M.C. Mehta v. UOI (1987 — Oleum Gas Leak):</strong> Hazardous enterprise → absolutely liable. <strong>NO exceptions whatsoever.</strong> Compensation correlates with enterprise size. Bhopal Gas Case applied same principle.</p>
+<p><strong>Statutory Liability:</strong> Imposed directly by statute — Motor Vehicles Act | Workmen's Compensation Act | Consumer Protection Act.</p>`},
+{h:"7. Parties to Proceedings", c:`<table class="data"><tr><th>Party</th><th>Can Sue</th><th>Can Be Sued</th><th>Special Rules</th></tr>
+<tr><td>State/Government</td><td>Yes</td><td>Yes (limited)</td><td>Immune for sovereign functions</td></tr>
+<tr><td>Corporation</td><td>Yes</td><td>Yes</td><td>Liable for employees' torts</td></tr>
+<tr><td>Minor</td><td>Yes (next friend)</td><td>Yes</td><td>Minority no defence</td></tr>
+<tr><td>Husband & Wife</td><td>Yes (each other)</td><td>Yes</td><td>Old bar abolished (1962)</td></tr>
+<tr><td>Insolvent</td><td>Yes (personal wrongs)</td><td>Yes</td><td>Property wrongs → Official Assignee</td></tr>
+<tr><td>Unincorporated Assoc.</td><td>No</td><td>No</td><td>Individual members sued personally</td></tr></table>
+<p><strong>State Liability Cases:</strong></p>
+<ul><li><em>P&O Steam v. Sec. of State (1861)</em>: Non-sovereign function (dockyard) → State LIABLE.</li>
+<li><em>State of Rajasthan v. Vidyavathi (1962)</em>: Government jeep accident → State LIABLE (welfare state principle).</li>
+<li><em>Kasturi Lal v. State of UP (1965)</em>: Police malkana = sovereign function → State NOT liable (now weakened by later judgments).</li></ul>`}
+]},
+{title:"UNIT II — Defences, Vicarious & Other Liabilities", color:"#1b5e20", sections:[
+{h:"1. General Defences — Overview", c:`<table class="data"><tr><th>Defence</th><th>Key Condition</th><th>Effect</th></tr>
+<tr><td>Volenti Non Fit Injuria</td><td>Free, voluntary, informed consent to risk</td><td>Complete defence</td></tr>
+<tr><td>Contributory Negligence</td><td>Plaintiff's own fault contributed</td><td>Reduces or defeats claim</td></tr>
+<tr><td>Act of God (Vis Major)</td><td>Extraordinary natural event — unforeseeable</td><td>Complete defence</td></tr>
+<tr><td>Private Defence</td><td>Proportionate force used</td><td>Complete defence</td></tr>
+<tr><td>Necessity</td><td>Greater harm prevented</td><td>Complete defence</td></tr>
+<tr><td>Statutory Authority</td><td>Act authorised by legislature</td><td>Complete defence</td></tr>
+<tr><td>Inevitable Accident</td><td>Unavoidable despite reasonable care</td><td>Complete defence</td></tr>
+<tr><td>Mistake</td><td>Bona fide error</td><td>Generally NOT a defence</td></tr></table>`},
+{h:"2. Defences — Key Cases", c:`<p><strong>Volenti Non Fit Injuria</strong> — "To one who consents, no injury is done." Essentials: Knowledge + voluntary acceptance + prior consent + no fraud.</p>
+<ul><li><em>Hall v. Brooklands Auto Racing Club</em>: Spectator at race — volenti applied.</li>
+<li><em>Dann v. Hamilton</em>: Drunk driving — volenti NOT applied (full risk not accepted).</li>
+<li><em>Baker v. T.E. Hopkins</em>: Doctor rescuing workers against employer's instruction — volenti NOT applied (brave rescue).</li>
+<li><em>Thomas v. Quartermaine</em>: Workman knowing dangerous job — volenti applied.</li></ul>
+<p><strong>Note:</strong> Mere knowledge (scienti) ≠ consent (volenti).</p>
+<p><strong>Contributory Negligence:</strong></p>
+<ul><li><em>Butterfield v. Forrester (1809)</em>: Old rule — complete defeat of claim.</li>
+<li><em>Davies v. Mann</em>: Last Opportunity Rule — person with last clear chance to avoid accident bears liability.</li></ul>
+<p><strong>Act of God:</strong> <em>Nichols v. Marsland</em>: Extraordinary rainfall — Act of God defence succeeded.</p>
+<p><em>Ramalinga Nadar v. Narayana Reddiar</em>: Communal riots = human agency, NOT Act of God.</p>
+<p><strong>Private Defence:</strong> <em>Bird v. Holbrook</em>: Spring guns without notice = disproportionate force — defence FAILED.</p>
+<p><strong>Necessity:</strong> <em>Cope v. Sharpe</em>: Burning heather to prevent fire spreading — necessity SUCCEEDED.</p>
+<p><em>Leigh v. Gladstone</em>: Force-feeding hunger striker — necessity succeeded.</p>
+<p><strong>Statutory Authority:</strong> <em>Vaughan v. Taff Vale Railway</em>: Sparks from authorised railway — not liable.</p>
+<p><strong>Inevitable Accident:</strong> <em>Stanley v. Powell</em>: Pellet ricocheting off tree — not liable.</p>
+<p><strong>Mistake:</strong> <em>Consolidated Co. v. Curtis</em>: Auctioneer selling goods mistakenly — liable for conversion (mistake generally no defence).</p>`},
+{h:"3. Vicarious Liability", c:`<p><strong>Definition:</strong> Liability of one person for tort committed by another due to their relationship.</p>
+<p><strong>Maxim:</strong> <em>Qui facit per alium facit per se</em> — "He who acts through another, acts himself."</p>
+<p><strong>Master-Servant (Control Test):</strong> Master controls not only WHAT but HOW work is done.</p>
+<table class="data"><tr><th>Point</th><th>Servant / Employee</th><th>Independent Contractor</th></tr>
+<tr><td>Control</td><td>Employer controls HOW</td><td>Employer controls only WHAT</td></tr>
+<tr><td>Liability</td><td>Master vicariously liable</td><td>Employer generally NOT liable</td></tr>
+<tr><td>Tools</td><td>Employer usually provides</td><td>Contractor uses own tools</td></tr></table>
+<p><strong>Course of Employment Cases:</strong></p>
+<ul><li><em>Joel v. Morrison</em>: Servant on "frolic of his own" — master NOT liable.</li>
+<li><em>Century Insurance v. NIR Transport</em>: Smoking while unloading petrol — master LIABLE (wrong way of authorised act).</li>
+<li><em>Limpus v. London General Omnibus</em>: Racing despite prohibition — master LIABLE.</li>
+<li><em>Lloyd v. Grace Smith</em>: Clerk's fraud within apparent authority — employer LIABLE.</li>
+<li><em>Mersey Docks v. Coggins</em>: Borrowed servant — general employer remains liable.</li></ul>
+<p><strong>Partners:</strong> Each partner liable for torts of others in ordinary course of business. <em>Hamlyn v. John Houston</em>: Bribery by one partner — firm liable.</p>
+<p><strong>Independent Contractors — Exceptions:</strong> Non-delegable duties | Extra-hazardous work | Operations on highways.</p>
+<p><em>Honeywill & Stein v. Larkin Brothers</em>: Flash photography = extra-hazardous → employer liable.</p>`},
+{h:"4. State Liability & Sovereign Immunity", c:`<p><strong>Art. 300 Constitution:</strong> Government can sue and be sued.</p>
+<table class="data"><tr><th>Sovereign Function</th><th>Non-Sovereign Function</th></tr>
+<tr><td>Military, law-making, police powers</td><td>Hospitals, roads, public works, dockyard</td></tr>
+<tr><td>State IMMUNE from suit</td><td>State LIABLE in tort</td></tr></table>
+<ul><li><em>P&O Steam (1861)</em>: Dockyard = non-sovereign → LIABLE.</li>
+<li><em>Vidyavathi (1962)</em>: Government jeep = non-sovereign → LIABLE.</li>
+<li><em>Kasturi Lal (1965)</em>: Police malkana = sovereign → NOT liable (weakened by later judgments).</li>
+<li><em>N. Nagendra Rao v. State of AP (1994)</em>: Sovereign immunity significantly narrowed.</li>
+<li><em>Chandrima Das (2000)</em>: Railway employees' rape — State vicariously LIABLE.</li></ul>`},
+{h:"5. Joint Liability", c:`<p><strong>Joint Tortfeasors:</strong> Two or more persons jointly committing the SAME tort → each <strong>jointly and severally liable</strong> for full damage.</p>
+<ul><li><em>Brooke v. Bool</em>: Father and son searching for gas leak together — both liable as joint tortfeasors.</li></ul>
+<p><strong>Consequences:</strong> Each liable for full amount | Contribution from co-tortfeasors available | Release of one may release others (now modified by statute).</p>`},
+{h:"6. Occupier's Liability", c:`<table class="data"><tr><th>Category</th><th>Duty Owed</th><th>Case</th></tr>
+<tr><td><strong>Invitee</strong> (business/contractual entry)</td><td>Highest — reasonable care against unusual dangers</td><td>Indermaur v. Dames</td></tr>
+<tr><td><strong>Licensee</strong> (permission, own benefit)</td><td>Warn of concealed dangers/traps</td><td>Lowery v. Walker</td></tr>
+<tr><td><strong>Trespasser</strong> (no permission)</td><td>Not to inflict wilful harm</td><td>Robert Addie v. Dumbreck</td></tr></table>
+<p><em>BRB v. Herrington (1972 HL)</em>: "Common humanity" standard — if occupier knows of likely trespassers and danger, duty arises. Child of 6 injured on railway live rail.</p>`},
+{h:"7. Extinction of Tortious Liability", c:`<table class="data"><tr><th>Mode</th><th>Meaning</th></tr>
+<tr><td>Waiver</td><td>Election between two inconsistent rights — abandoning one</td></tr>
+<tr><td>Acquiescence</td><td>Consent by inaction (<em>qui tacet consentire videtur</em>)</td></tr>
+<tr><td>Release</td><td>Formal written renunciation of right to sue</td></tr>
+<tr><td>Accord & Satisfaction</td><td>Agreement + performance extinguishes liability</td></tr>
+<tr><td>Judgment Recovered</td><td>Cause of action merges in judgment</td></tr>
+<tr><td>Death</td><td><em>Actio personalis moritur cum persona</em> — modified by statute</td></tr>
+<tr><td>Limitation</td><td>Defamation/False Imprisonment: 1 year | Negligence/Nuisance/Malicious Prosecution: 3 years</td></tr></table>`},
+{h:"8. Effect of Death on Tortious Liability", c:`<p><strong>Common Law:</strong> <em>Actio personalis moritur cum persona</em> — personal actions die with the person (either party dying extinguishes the action).</p>
+<p><strong>Fatal Accidents Act, 1855 (India) s.1A:</strong> Where death is caused by a wrongful act — wrongdoer remains liable. Action by legal representatives for benefit of dependants (wife, husband, parent, child). Time limit: <strong>2 years.</strong></p>
+<p><strong>Multiplier Method:</strong> Annual Dependency (Multiplicand) × Multiplier = Lump Sum Award.</p>
+<ul><li><em>Davies v. Powell Duffryn (1942)</em>: Multiplier method established.</li>
+<li><em>Gobald Motor Service v. Veluswami (1962 SC)</em>: Future earnings/promotion prospects considered.</li></ul>`}
+]},
+{title:"UNIT III — Specific Torts", color:"#4a148c", sections:[
+{h:"1. Assault", c:`<p><strong>Definition:</strong> An act causing the plaintiff to reasonably apprehend <strong>immediate and unlawful force</strong> — no actual contact needed. <strong>Actionable per se.</strong></p>
+<p><strong>Essentials:</strong> (1) Act by defendant (2) Reasonable apprehension (3) Immediate/imminent threat (4) Unlawfulness (5) Apparent ability to carry out threat.</p>
+<ul><li><em>Stephens v. Myers (1830)</em>: Advancing towards plaintiff (stopped by bystanders) — assault committed.</li>
+<li><em>Turbervell v. Savage (1669)</em>: Hand on sword + words negating threat ("if it were not Assize-time...") — <strong>NO</strong> assault.</li>
+<li><em>Read v. Coker (1853)</em>: Surrounding plaintiff + threatening words — assault.</li>
+<li><em>Police v. Greaves</em>: Pointing unloaded gun (plaintiff unaware it was unloaded) — assault.</li></ul>
+<p><strong>Assault vs Battery:</strong> Assault = apprehension of force (no contact). Battery = actual physical contact. Every battery preceded by assault; assault can exist without battery.</p>`},
+{h:"2. Battery", c:`<p><strong>Definition:</strong> Intentional and direct application of force to another <strong>without consent</strong> and without lawful justification. Even the slightest touching suffices. <strong>Actionable per se.</strong></p>
+<p><strong>Essentials:</strong> (1) Physical contact (2) Intentional (3) Without consent (4) Unlawful (5) Direct.</p>
+<ul><li><em>Cole v. Turner (1704)</em>: "The least touching of another in anger is a battery."</li>
+<li><em>Pursell v. Horn</em>: Throwing water on plaintiff — battery.</li>
+<li><em>Schloendorff v. NY Hospital</em>: Medical treatment without consent = battery ("every human being has right to determine what shall be done with his own body").</li>
+<li><em>Nash v. Sheen</em>: Hair treatment beyond scope of consent given — battery.</li>
+<li><em>Wilson v. Pringle (1987)</em>: Touching must be "hostile" or not ordinarily acceptable — school prank case.</li></ul>`},
+{h:"3. False Imprisonment", c:`<p><strong>Definition:</strong> Unlawful and <strong>total restraint</strong> of personal liberty without consent or lawful justification. <strong>Actionable per se.</strong> Knowledge of confinement NOT required.</p>
+<p><strong>Essentials:</strong> (1) Total restraint (2) Without consent (3) Unlawful (4) Knowledge not required (5) Duration irrelevant.</p>
+<ul><li><em>Bird v. Jones (1845)</em>: Partial restraint (could turn back) — <strong>NOT</strong> false imprisonment.</li>
+<li><em>Meering v. Grahame-White (1920)</em>: Guards outside room unknown to plaintiff — IS false imprisonment.</li>
+<li><em>Herd v. Weardale Steel (1915)</em>: Miner voluntarily entered mine; employer not obliged to bring him up — no FI.</li>
+<li><em>R v. Governor of Brockhill Prison</em>: Detained beyond lawful release date — false imprisonment.</li></ul>
+<table class="data"><tr><th>Point</th><th>Malicious Prosecution</th><th>False Imprisonment</th></tr>
+<tr><td>Malice</td><td>Essential</td><td>Not required</td></tr>
+<tr><td>Actionable per se</td><td>No — damage needed</td><td>Yes</td></tr>
+<tr><td>Termination</td><td>Must be in plaintiff's favour</td><td>Not required</td></tr></table>
+<p><strong>Remedies:</strong> Habeas corpus | Damages | Self-help (reasonable force to escape).</p>`},
+{h:"4. Malicious Prosecution", c:`<p><strong>Definition:</strong> Institution of criminal proceedings without reasonable and probable cause, with malice, which terminates in the plaintiff's favour, causing damage. <strong>NOT actionable per se.</strong></p>
+<p><strong>Essentials:</strong> (1) Prosecution by defendant (2) No reasonable & probable cause (3) Malice (4) Terminates in plaintiff's favour (5) Damage.</p>
+<ul><li><em>Hicks v. Faulkner (1878)</em>: "Reasonable and probable cause" requires honest belief + objectively reasonable grounds.</li>
+<li><em>Abrath v. NE Railway (1883)</em>: All essentials satisfied — railway liable.</li>
+<li><em>Nagendra Nath Ray v. Basanta Das</em>: False criminal complaint — liable.</li></ul>`},
+{h:"5. Nervous Shock (Psychiatric Injury)", c:`<p><strong>Definition:</strong> Recognisable <strong>psychiatric illness</strong> (not mere grief or distress) caused by defendant's tort. Must be a medically recognised condition.</p>
+<table class="data"><tr><th></th><th>Primary Victim</th><th>Secondary Victim</th></tr>
+<tr><td>Who</td><td>In zone of physical danger</td><td>Bystander/witness not personally at risk</td></tr>
+<tr><td>Requirements</td><td>Psychiatric illness from being in danger</td><td>(1) Close tie of love & affection (2) Proximity in time & space (3) Perception by unaided senses</td></tr>
+<tr><td>Case</td><td>Page v. Smith (1995 HL)</td><td>Alcock v. Chief Constable (1991 HL)</td></tr></table>
+<ul><li><em>Dulieu v. White (1901)</em>: First recognition — zone of physical danger (pregnant barmaid).</li>
+<li><em>Hambrook v. Stokes (1925)</em>: Shock from danger to relatives — recoverable.</li>
+<li><em>Alcock (1991 — Hillsborough)</em>: TV watching NOT sufficient proximity — 3 requirements for secondary victims.</li>
+<li><em>McLoughlin v. O'Brian (1983)</em>: Immediate aftermath at hospital — recoverable.</li>
+<li><em>Wilkinson v. Downton (1897)</em>: False news of husband's injury (joke) — intentional infliction — liable.</li></ul>
+<p><strong>Thin Skull Rule:</strong> Defendant takes plaintiff as he finds him — fully liable for all consequences even if pre-existing vulnerability.</p>`},
+{h:"6. Trespass to Immovable Property (Land)", c:`<p><strong>Definition:</strong> Direct and unjustifiable interference with <strong>possession</strong> of land. Protects possession, not ownership. <strong>Actionable per se.</strong></p>
+<p><strong>Maxim:</strong> <em>Cuius est solum, eius est usque ad coelum et ad inferos</em> — landowner owns up to sky and down to depths (subject to modern limitations).</p>
+<p><strong>Essentials:</strong> (1) Entry/interference (2) Direct (3) Without consent (4) Plaintiff has possession (5) Actionable per se.</p>
+<p><strong>Forms:</strong> Trespass by entry | By remaining after licence revoked | By placing objects | Continuing trespass | Trespass ab initio (entry lawful but authority abused).</p>
+<ul><li><em>Entick v. Carrington (1765)</em>: General warrant invalid — "every invasion of private property, be it ever so minute, is a trespass."</li>
+<li><em>Bernstein v. Skyviews (1978)</em>: Aircraft at reasonable height — NO trespass (airspace rights limited).</li>
+<li><em>Kelsen v. Imperial Tobacco (1957)</em>: Low-height sign projecting into airspace = trespass.</li>
+<li><em>Holmes v. Wilson (1839)</em>: Continuing trespass — fresh cause of action every day.</li></ul>
+<p><strong>Remedies:</strong> Damages | Injunction | Mesne profits | Ejectment | Self-help.</p>`},
+{h:"7. Nuisance — Public & Private", c:`<p><strong>Definition (Winfield):</strong> Unlawful interference with a person's use or enjoyment of land or a right connected with it.</p>
+<table class="data"><tr><th>Point</th><th>Public Nuisance</th><th>Private Nuisance</th></tr>
+<tr><td>Nature</td><td>Crime + Tort</td><td>Tort only</td></tr>
+<tr><td>Affects</td><td>Public/class of persons</td><td>Individual with interest in land</td></tr>
+<tr><td>Damage</td><td>Special damage needed for private action</td><td>Substantial interference</td></tr>
+<tr><td>IPC</td><td>s.268 IPC; s.133 CrPC</td><td>—</td></tr></table>
+<p><strong>Public Nuisance — Special Damage:</strong></p>
+<ul><li><em>Rose v. Miles (1815)</em>: Blocked navigable creek — extra transport costs = special damage → entitled to sue.</li>
+<li><em>Winterbottom v. Lord Derby</em>: Blocked footway — no special damage → no private action.</li></ul>
+<p><strong>Private Nuisance Essentials:</strong> (1) Indirect interference (2) Unreasonable use of land (3) Substantial damage (4) Continuity (5) Plaintiff has interest in land.</p>
+<p><strong>Key Cases:</strong></p>
+<ul><li><em>Sturges v. Bridgman (1879)</em>: Locality matters; prescription no defence until nuisance commences. "Coming to the nuisance" is NOT a valid defence.</li>
+<li><em>Hollywood Silver Fox Farm v. Emmett</em>: Malice renders otherwise lawful act a nuisance.</li>
+<li><em>Christie v. Davey</em>: Retaliatory noise made with malice — nuisance.</li>
+<li><em>Robinson v. Kilvert</em>: Abnormally sensitive goods — defendant NOT liable.</li>
+<li><em>Halsey v. Esso Petroleum</em>: Acid smuts + noise — both actionable nuisances.</li></ul>
+<p><strong>Valid Defences:</strong> Prescription (20+ years) | Statutory authority | Consent.</p>
+<p><strong>NOT valid:</strong> Coming to nuisance | Many others doing it | Social utility alone.</p>
+<p><strong>Remedies:</strong> Damages | Injunction | Abatement (self-help — notice usually required).</p>`},
+{h:"8. Torts to Movable Property", c:`<table class="data"><tr><th>Tort</th><th>Act</th><th>Plaintiff Needs</th><th>Remedy</th></tr>
+<tr><td><strong>Trespass to Goods</strong></td><td>Direct, intentional interference</td><td>Possession at time of act</td><td>Damages (nominal/substantial)</td></tr>
+<tr><td><strong>Conversion (Trover)</strong></td><td>Treating goods as own / depriving owner</td><td>Title or right to possession</td><td>Full value of goods</td></tr>
+<tr><td><strong>Detinue</strong></td><td>Wrongful detention after demand</td><td>Right to possession + demand made</td><td>Return of goods OR value + damages</td></tr></table>
+<ul><li><em>Kirk v. Gregory (1876)</em>: Moving rings without authority = trespass to goods.</li>
+<li><em>Hollins v. Fowler (1875 HL)</em>: Innocent agent selling another's goods = conversion.</li>
+<li><em>Fouldes v. Willoughby (1841)</em>: Merely removing goods = trespass, NOT conversion (no ownership claim).</li>
+<li><em>Ashby v. Tolhurst (1937)</em>: Car attendant releasing car to stranger = conversion.</li></ul>`}
+]},
+{title:"UNIT IV — Defamation, Negligence, Business Torts & Remedies", color:"#b71c1c", sections:[
+{h:"1. Defamation", c:`<p><strong>Definition (Winfield):</strong> Publication of a statement tending to lower the plaintiff in the estimation of right-thinking members of society, or expose them to hatred/contempt/ridicule, or discredit them in their profession.</p>
+<p><strong>Three Common Essentials:</strong></p>
+<ul><li>Defamatory statement — Lord Atkin's test (<em>Sim v. Stretch</em>): "Would words lower plaintiff in estimation of right-thinking members of society?"</li>
+<li>Must refer to plaintiff — even accidentally (<em>Hulton v. Jones</em>: fictional character — real person could sue).</li>
+<li>Publication to a third party — each separate communication is a fresh publication.</li></ul>
+<p><em>Knupffer v. London Express</em>: Group defamation — individual can sue only if words specifically refer to them.</p>
+<table class="data"><tr><th>Point</th><th>LIBEL</th><th>SLANDER</th></tr>
+<tr><td>Form</td><td>Permanent (written, film, effigy)</td><td>Transient (spoken words, gestures)</td></tr>
+<tr><td>Crime?</td><td>Yes — crime + tort</td><td>No — tort only</td></tr>
+<tr><td>Actionable per se?</td><td>YES</td><td>NO — special damage needed</td></tr>
+<tr><td>Exceptions (per se)</td><td>—</td><td>(1) Criminal offence (2) Contagious disease (3) Profession/trade (4) Unchastity of woman</td></tr></table>
+<ul><li><em>Monson v. Tussauds (1894)</em>: Wax effigy placed near Chamber of Horrors = libel.</li>
+<li><em>Youssoupoff v. MGM (1934)</em>: Film = permanent form = libel.</li>
+<li><em>Gray v. Jones</em>: Oral imputation of criminal offence — actionable per se (exception 1).</li></ul>
+<p><strong>Defences:</strong></p>
+<ul><li><strong>Justification (Truth)</strong> — complete civil defence. Criminal defamation: truth + public good.</li>
+<li><strong>Fair Comment</strong> — honest opinion on public interest matter, based on true facts, without malice. (<em>Merivale v. Carson</em>)</li>
+<li><strong>Absolute Privilege</strong> — Parliamentary/judicial proceedings; State communications — no liability even with malice.</li>
+<li><strong>Qualified Privilege</strong> — duty + corresponding interest; malice destroys defence. (<em>Adam v. Ward</em>)</li>
+<li><strong>Consent of plaintiff | Innocent dissemination.</strong></li></ul>`},
+{h:"2. Negligence as an Independent Tort", c:`<p><strong>Three Elements:</strong></p>
+<p><strong>1. DUTY OF CARE:</strong></p>
+<ul><li><em>Donoghue v. Stevenson (1932 — Snail in Bottle)</em>: Lord Atkin's <strong>Neighbour Principle</strong> — "take reasonable care to avoid acts/omissions likely to injure your neighbour" (persons closely and directly affected). Manufacturer owes duty directly to consumer.</li>
+<li><em>Caparo v. Dickman (1990)</em>: <strong>Three-Stage Test</strong>: (1) Foreseeability (2) Proximity (3) Fair, just and reasonable.</li>
+<li><em>Home Office v. Dorset Yacht (1970)</em>: Escaped borstal boys — duty owed for foreseeable damage.</li></ul>
+<p><strong>2. BREACH OF DUTY — Standard of Care (Reasonable Man):</strong></p>
+<ul><li>Probability of harm — <em>Bolton v. Stone</em></li>
+<li>Severity of harm — <em>Paris v. Stepney BC</em> (one-eyed worker — greater precaution required)</li>
+<li>Social utility — <em>Watt v. Hertfordshire CC</em></li>
+<li><strong>Bolam Test:</strong> Professional judged against reasonably competent professional in that field. (<em>Bolam v. Friern Hospital</em>)</li>
+<li><em>Blyth v. Birmingham Waterworks</em>: Classic statement — burst pipe during extraordinary frost — not negligent.</li></ul>
+<p><strong>3. DAMAGE:</strong> Negligence is <strong>NOT actionable per se</strong> — actual damage + damage not too remote required.</p>`},
+{h:"3. Res Ipsa Loquitur", c:`<p><strong>Meaning:</strong> "The thing speaks for itself." Raises prima facie inference of negligence — burden shifts to defendant to explain.</p>
+<p><strong>Three Conditions:</strong> (1) Accident doesn't normally happen without negligence (2) Thing under defendant's exclusive control (3) No explanation given.</p>
+<ul><li><em>Byrne v. Boadle (1863)</em>: Barrel of flour falling from warehouse window.</li>
+<li><em>Scott v. London & St Katherine Docks (1865)</em>: Six bags of sugar falling — classic statement of conditions.</li>
+<li><em>Mahon v. Osborne (1939)</em>: Swab left inside patient after operation.</li></ul>
+<p><strong>Effect:</strong> Evidential presumption only — defendant must offer plausible innocent explanation to rebut inference.</p>`},
+{h:"4. Torts Against Business Relations", c:`<p><strong>INJURIOUS FALSEHOOD (Malicious Falsehood):</strong></p>
+<p>False statement about plaintiff's <strong>goods/business</strong> (not person) made maliciously causing actual financial damage. NOT actionable per se.</p>
+<p><strong>Essentials:</strong> (1) False statement of fact (2) Publication to third party (3) Malice (4) Actual financial damage.</p>
+<ul><li><em>Ratcliffe v. Evans (1892)</em>: False newspaper statement business had closed — liable.</li>
+<li><em>White v. Mellin</em>: Mere puffery about own goods — NOT actionable.</li>
+<li><em>Kaye v. Robertson (1991)</em>: False "voluntary interview" published — malicious falsehood.</li></ul>
+<table class="data"><tr><th>Point</th><th>Injurious Falsehood</th><th>Defamation</th></tr>
+<tr><td>Subject</td><td>Plaintiff's goods/business</td><td>Plaintiff's personal reputation</td></tr>
+<tr><td>Malice</td><td>Essential</td><td>Not always required</td></tr>
+<tr><td>Actionable per se</td><td>No</td><td>Libel = yes</td></tr></table>
+<p><strong>NEGLIGENT MISSTATEMENT:</strong></p>
+<p>Negligent false statement causing pure economic loss where <strong>special relationship</strong> exists (proximity + voluntary assumption of responsibility + reasonable reliance).</p>
+<ul><li><em>Hedley Byrne v. Heller (1964 HL)</em>: Special relationship established but disclaimer negated liability — <strong>foundational case</strong>.</li>
+<li><em>Caparo v. Dickman</em>: Auditors — no duty to potential investors.</li>
+<li><em>Smith v. Eric S. Bush (1990)</em>: Surveyor liable to house buyer — foreseeable reliance.</li></ul>
+<p><strong>PASSING OFF:</strong> Protects goodwill. <strong>Classic Trinity</strong> (Lord Oliver in <em>Reckitt & Colman v. Borden — Jif Lemon</em>):</p>
+<ul><li><strong>Goodwill</strong> — plaintiff's reputation attached to goods/services.</li>
+<li><strong>Misrepresentation</strong> — in course of trade, leading public to confuse defendant's goods with plaintiff's.</li>
+<li><strong>Damage</strong> — to goodwill.</li></ul>
+<p><em>Erven Warnink v. Townend (Advocaat Case)</em>: Extended passing off — class of traders protected.</p>
+<p><strong>CONSPIRACY:</strong></p>
+<table class="data"><tr><th>Point</th><th>Conspiracy to Injure</th><th>Unlawful Means Conspiracy</th></tr>
+<tr><td>Means</td><td>Lawful means</td><td>Unlawful means</td></tr>
+<tr><td>Purpose</td><td>Predominant purpose = injury to plaintiff</td><td>Intention to harm + unlawful means</td></tr>
+<tr><td>Case</td><td>Quinn v. Leathem (1901 HL)</td><td>Lonrho v. Shell Petroleum</td></tr></table>
+<ul><li><em>Quinn v. Leathem</em>: Union threatened customers — predominant purpose to injure → liable.</li>
+<li><em>Crofter Harris Tweed v. Veitch</em>: Union acted to protect members' legitimate interests → NOT conspiracy.</li></ul>`},
+{h:"5. Torts Affecting Family Relations", c:`<table class="data"><tr><th>Tort</th><th>Definition</th><th>Status</th></tr>
+<tr><td>Enticement of Spouse</td><td>Inducing spouse to leave matrimonial home</td><td>Abolished in many jurisdictions</td></tr>
+<tr><td>Harbouring Spouse</td><td>Knowingly sheltering deserted spouse without justification</td><td>Still actionable in some</td></tr>
+<tr><td>Adultery/Criminal Conversation</td><td>Sexual intercourse with another's spouse</td><td>Abolished (UK & India)</td></tr>
+<tr><td>Enticement of Child</td><td>Taking child from parent's custody without authority</td><td>Actionable</td></tr>
+<tr><td>Per Quod Servitium Amisit</td><td>Loss of servant's/family member's services due to tort</td><td>Limited application today</td></tr></table>
+<ul><li><em>Gray v. Gee (1923)</em>: Enticement of wife — liable (loss of consortium).</li>
+<li><em>Butterworth v. Butterworth</em>: Harbouring wife without justification — liable.</li></ul>`},
+{h:"6. Damages — Kinds & Assessment", c:`<table class="data"><tr><th>Type</th><th>When Awarded</th></tr>
+<tr><td><strong>Nominal</strong></td><td>Legal right infringed, no actual loss (torts per se)</td></tr>
+<tr><td><strong>Contemptuous/Derisory</strong></td><td>Plaintiff wins but case is unmeritorious</td></tr>
+<tr><td><strong>Compensatory (Ordinary)</strong></td><td>Standard remedy — restitutio in integrum</td></tr>
+<tr><td><strong>Special</strong></td><td>Specific quantifiable losses — must be pleaded</td></tr>
+<tr><td><strong>General</strong></td><td>Naturally arising losses — need not be specifically pleaded</td></tr>
+<tr><td><strong>Aggravated</strong></td><td>High-handed/malicious conduct worsens injury to feelings</td></tr>
+<tr><td><strong>Exemplary/Punitive</strong></td><td>Punish defendant — 3 categories (Rookes v. Barnard): (1) Oppressive govt acts (2) Calculated profit motive (3) Statute</td></tr>
+<tr><td><strong>Prospective</strong></td><td>Future losses certain to arise</td></tr></table>
+<p><strong>Assessment Principles:</strong> <em>Restitutio in integrum</em> | Once and for all rule | Causation (but for test) | Duty to mitigate.</p>
+<p><em>Darbishire v. Warran</em>: Failure to mitigate — only cheaper replacement option recoverable.</p>
+<p><strong>Multiplier Method:</strong> Annual loss (Multiplicand) × Multiplier (based on age/working life) = Lump Sum.</p>`},
+{h:"7. Remoteness of Damage", c:`<table class="data"><tr><th>Test</th><th>Rule</th><th>Case</th><th>Status</th></tr>
+<tr><td>Directness Test</td><td>Liable for ALL direct consequences whether foreseeable or not</td><td>Re Polemis (1921)</td><td><strong>REJECTED</strong></td></tr>
+<tr><td>Reasonable Foreseeability</td><td>Liable only for TYPE of damage reasonably foreseeable</td><td>Wagon Mound No.1 (1961)</td><td><strong>CURRENT LAW</strong></td></tr></table>
+<ul><li><em>Hughes v. Lord Advocate (1963)</em>: Burns from fire foreseeable (type) — liable even though explosion sequence was unforeseeable.</li>
+<li><em>Doughty v. Turner Mfg</em>: Explosion from chemical reaction — NOT foreseeable type — not liable.</li>
+<li><em>Smith v. Leech Brain (1962)</em>: Burn triggered cancer due to pre-existing condition — <strong>Thin Skull Rule</strong> — fully liable.</li></ul>
+<p><strong>Thin Skull Rule:</strong> Defendant takes plaintiff as he finds him — liable for full extent even if unforeseeable due to plaintiff's vulnerability. Exception to remoteness principle.</p>`},
+{h:"8. Injunctions & Death in Tort", c:`<table class="data"><tr><th>Kind</th><th>Description</th></tr>
+<tr><td>Temporary/Interlocutory</td><td>Preserves status quo pending full hearing</td></tr>
+<tr><td>Perpetual/Permanent</td><td>Final order after full trial</td></tr>
+<tr><td>Prohibitory</td><td>Orders defendant to STOP doing something</td></tr>
+<tr><td>Mandatory</td><td>Orders defendant to DO a positive act</td></tr>
+<tr><td>Quia Timet</td><td>Preventive — restrains apprehended/threatened tort before it occurs</td></tr></table>
+<p><em>American Cyanamid v. Ethicon (1975 HL)</em>: Principles for interlocutory injunctions: (1) Serious question to be tried (2) Adequacy of damages for each party (3) Balance of convenience.</p>
+<p><strong>Death — Actio Personalis:</strong> <em>Actio personalis moritur cum persona</em> — personal actions die with the person. Modified by Law Reform Act 1934 (UK) and Fatal Accidents Act 1855 (India). Motor Vehicles Act 1988 — claims survive death of tortfeasor.</p>`}
+]},
+{title:"UNIT V — Consumer Protection Laws", color:"#e65100", sections:[
+{h:"1. Common Law & Consumer | Caveat Emptor", c:`<p><strong>Common Law Limitations:</strong> Privity barrier (only contracting party could sue manufacturer) | Difficult to prove negligence | No class actions | Expensive litigation.</p>
+<p><em>Donoghue v. Stevenson (1932)</em>: Manufacturer owes duty of care directly to consumer even without a contract — opened door to consumer protection in tort.</p>
+<p><strong>Caveat Emptor</strong> — "Let the buyer beware." Old rule: buyer purchases at own risk.</p>
+<p><strong>6 Exceptions where Caveat Emptor does NOT apply:</strong></p>
+<ul><li><strong>Fitness for particular purpose</strong> (s.16(1) Sale of Goods Act) — buyer relies on seller's skill.</li>
+<li><strong>Sale by description</strong> (s.15) — goods must correspond with description.</li>
+<li><strong>Sale by sample</strong> (s.17) — bulk must correspond with sample.</li>
+<li><strong>Fraud or misrepresentation</strong> by seller — concealment of defects.</li>
+<li><strong>Usage of trade</strong> — custom making seller liable for quality.</li>
+<li><strong>Sale on approval</strong> (s.24) — risk on seller until buyer approves.</li></ul>
+<p><strong>Modern Shift:</strong> Caveat Emptor → <strong>Caveat Venditor</strong> ("Let the seller beware") under CPA 2019. Burden now on seller to ensure goods/services are safe.</p>`},
+{h:"2. Consumerism & Unfair Trade Practices", c:`<p><strong>Consumerism:</strong> Social movement to protect consumer interests. President Kennedy's 4 rights (1962): Safety | Information | Choice | Heard — foundation of modern consumer movement.</p>
+<p><strong>Unfair Trade Practices — s.2(47) CPA 2019:</strong></p>
+<ul><li>False representation about quality, grade, characteristics.</li>
+<li>False claims of sponsorship or approval.</li>
+<li>Misleading advertisements about price or facts.</li>
+<li>Offering prizes/gifts with intent not to fulfil.</li>
+<li>Non-compliance with product safety standards.</li>
+<li>Hoarding or destruction of goods to manipulate price.</li>
+<li>Sale of hazardous goods without mandatory warnings.</li></ul>
+<p><strong>Restrictive Trade Practices — s.2(41):</strong> Manipulating price/supply, imposing unjustified costs/restrictions.</p>
+<ul><li>Tie-in sales | Refusal to deal | Exclusive dealing | Price-fixing.</li></ul>`},
+{h:"3. Evolution of Consumer Protection Laws in India", c:`<table class="data"><tr><th>Year</th><th>Legislation</th><th>Significance</th></tr>
+<tr><td>Pre-Independence</td><td>Indian Contract Act 1872; Sale of Goods Act 1930</td><td>Basic contractual remedies only</td></tr>
+<tr><td>1954</td><td>Prevention of Food Adulteration Act</td><td>First specific consumer protection legislation</td></tr>
+<tr><td>1969</td><td>MRTP Act</td><td>Regulated monopolies and restrictive trade practices</td></tr>
+<tr><td><strong>1986</strong></td><td><strong>Consumer Protection Act 1986</strong></td><td><strong>First comprehensive consumer law — established District/State/National Forums</strong></td></tr>
+<tr><td>2002</td><td>Competition Act</td><td>Replaced MRTP; anti-competitive agreements and abuse of dominance</td></tr>
+<tr><td><strong>2019</strong></td><td><strong>Consumer Protection Act 2019</strong></td><td><strong>Current law — CCPA, e-filing, mediation, product liability, e-commerce</strong></td></tr></table>
+<p><strong>Why CPA 2019 was needed:</strong> E-commerce not covered by 1986 Act | Need for CCPA | Inadequate product liability provisions | Lengthy litigation | Modern unfair trade practices including misleading advertisements.</p>`},
+{h:"4. CPA 2019 — Key Definitions", c:`<p><strong>Enacted:</strong> 9 August 2019 | <strong>In Force:</strong> 20 July 2020 | Repeals CPA 1986.</p>
+<p><strong>Consumer — s.2(7):</strong> Person who buys goods/avails services for consideration — NOT for resale or commercial purpose. Self-employment/livelihood = IS a consumer. Includes beneficiaries of goods/services.</p>
+<p><strong>Who is NOT a consumer:</strong> Buying for resale | Buying for commercial purpose | Obtaining goods/services free.</p>
+<ul><li><em>Laxmi Engineering Works v. PSG (1995 SC)</em>: Industrial machine = commercial purpose = NOT consumer.</li>
+<li><em>Cheema Engineering v. Rajan Singh</em>: Truck for self-employment livelihood = IS consumer.</li>
+<li><em>Karnataka Power Transmission v. Ashok Iron Works (2009)</em>: Industrial electricity = commercial = NOT consumer.</li></ul>
+<p><strong>Defect — s.2(10):</strong> Fault in quality/quantity/potency/purity/standard of <strong>goods</strong>.</p>
+<p>Types: Manufacturing | Design | Deviation from law/contract/representation.</p>
+<p><strong>Deficiency — s.2(11):</strong> Fault in performance of <strong>services</strong> — includes negligence, omission, deliberate withholding of information.</p>
+<ul><li><em>IMA v. V.P. Shantha (1995 SC)</em>: Medical services = "services" under CPA; doctors liable for deficiency.</li>
+<li><em>Spring Meadows Hospital v. Harjol Ahluwalia (1998)</em>: Medical negligence = deficiency in service.</li></ul>`},
+{h:"5. Consumer Rights — s.2(9)", c:`<p><strong>Six Rights (Mnemonic: S-I-C-H-R-E):</strong></p>
+<table class="data"><tr><th>#</th><th>Right</th><th>Content</th><th>Example</th></tr>
+<tr><td>1</td><td><strong>Safety</strong></td><td>Protection against hazardous goods/services</td><td>ISI/BIS marks on electrical appliances</td></tr>
+<tr><td>2</td><td><strong>Informed</strong></td><td>Right to information on quality, quantity, price, standards</td><td>Mandatory labelling — ingredients, MRP, expiry</td></tr>
+<tr><td>3</td><td><strong>Choose</strong></td><td>Access to variety at competitive prices</td><td>Right to buy from any seller; no monopoly</td></tr>
+<tr><td>4</td><td><strong>Heard</strong></td><td>Interests receive due consideration at appropriate forums</td><td>Consumer representation on regulatory bodies</td></tr>
+<tr><td>5</td><td><strong>Redressal</strong></td><td>Seek redressal against unfair/restrictive trade practices</td><td>Filing complaint before Consumer Commission</td></tr>
+<tr><td>6</td><td><strong>Education</strong></td><td>Right to acquire knowledge to be an informed consumer</td><td>Jago Grahak Jago campaign</td></tr></table>`},
+{h:"6. Consumer Protection Councils & CCPA", c:`<p><strong>Consumer Protection Councils (Advisory Bodies Only):</strong></p>
+<table class="data"><tr><th>Council</th><th>Section</th><th>Chairperson</th><th>Meets</th></tr>
+<tr><td>Central (CCPC)</td><td>s.3</td><td>Union Minister — Consumer Affairs</td><td>At least once a year</td></tr>
+<tr><td>State (SCPC)</td><td>s.6</td><td>State Minister — Consumer Affairs</td><td>At least twice a year</td></tr>
+<tr><td>District (DCPC)</td><td>s.8</td><td>Collector of District</td><td>At least twice a year</td></tr></table>
+<p>⚠️ <strong>Councils are ADVISORY only — they do NOT adjudicate complaints.</strong></p>
+<p><strong>CCPA — Central Consumer Protection Authority (ss.10-27):</strong></p>
+<p>Constitution: Chief Commissioner + Commissioners + Investigation Wing (Director-General).</p>
+<p><strong>Key Powers — s.18:</strong></p>
+<ul><li>Inquire into violations of consumer rights.</li>
+<li>Investigate unfair trade practices and misleading advertisements.</li>
+<li>File class action complaints before Commissions.</li>
+<li>Order <strong>product recall</strong> of unsafe/hazardous goods — s.20.</li>
+<li><strong>Suo motu</strong> cognizance of consumer rights violations.</li>
+<li>Order refunds to consumers for deceptive practices.</li></ul>
+<p><strong>Penalties for Misleading Advertisements — s.21:</strong></p>
+<ul><li>1st offence: Manufacturer/Endorser → up to <strong>Rs. 10 lakhs</strong>.</li>
+<li>Subsequent offence → up to <strong>Rs. 50 lakhs</strong>.</li>
+<li>Endorser banned from endorsing: 1st offence → <strong>1 year</strong>; Subsequent → <strong>3 years</strong>.</li>
+<li>Exception: Endorser exercised due diligence in verifying truthfulness — not liable.</li></ul>`},
+{h:"7. Consumer Disputes Redressal Commissions", c:`<table class="data"><tr><th>Commission</th><th>Pecuniary Jurisdiction</th><th>President</th><th>Appeal To</th></tr>
+<tr><td><strong>District</strong></td><td>Up to Rs. 1 Crore</td><td>Retired District Judge + 2 Members</td><td>State Commission (45 days)</td></tr>
+<tr><td><strong>State</strong></td><td>Rs. 1 Cr – Rs. 10 Cr</td><td>Retired HC Judge + 4+ Members</td><td>National Commission (30 days)</td></tr>
+<tr><td><strong>National</strong></td><td>Above Rs. 10 Crore</td><td>Retired SC Judge + 4+ Members</td><td>Supreme Court (30 days)</td></tr></table>
+<p><strong>Comparison — 1986 Act vs 2019 Act:</strong></p>
+<table class="data"><tr><th>Commission</th><th>CPA 1986</th><th>CPA 2019</th></tr>
+<tr><td>District</td><td>Up to Rs. 20 Lakhs</td><td>Up to Rs. 1 Crore</td></tr>
+<tr><td>State</td><td>Rs. 20 Lakhs to Rs. 1 Crore</td><td>Rs. 1 Crore to Rs. 10 Crores</td></tr>
+<tr><td>National</td><td>Above Rs. 1 Crore</td><td>Above Rs. 10 Crores</td></tr></table>
+<p><strong>Powers — s.39:</strong> Repair goods | Replace goods | Refund price | Compensation | Punitive damages | Stop UTP | Withdraw hazardous goods | Corrective advertisement.</p>
+<p><strong>Who Can Complain — s.35:</strong> Consumer | Consumer association | Group of consumers (class complaint) | Central/State Government | CCPA | Legal heirs (death of consumer).</p>
+<p><strong>Filing Fee:</strong> Free for claims up to Rs. 5 lakhs. Scales up to Rs. 7,500 for National Commission.</p>
+<p><strong>Time Limit — s.69: 2 years</strong> from cause of action. Delay condoable for sufficient cause.</p>`},
+{h:"8. e-Filing of Complaints", c:`<p><strong>Portal:</strong> <strong>edaakhil.nic.in</strong></p>
+<p><strong>Features:</strong></p>
+<ul><li>No physical presence required — file from anywhere in India.</li>
+<li>24×7 access.</li>
+<li>All documents uploaded electronically (bills, receipts, warranty cards).</li>
+<li>Hearings via video conferencing.</li>
+<li>Online fee payment (UPI/card/net banking).</li>
+<li>Status tracking online.</li></ul>
+<p><strong>Step-by-Step Process:</strong></p>
+<ul><li>1. Register on edaakhil.nic.in with mobile number and email ID.</li>
+<li>2. Fill complaint form — consumer details, opposite party, facts, relief claimed.</li>
+<li>3. Upload supporting documents.</li>
+<li>4. Select appropriate Commission based on pecuniary jurisdiction.</li>
+<li>5. Pay filing fee online.</li>
+<li>6. Receive acknowledgment and case number; track progress.</li>
+<li>7. Attend hearings through video conferencing.</li></ul>
+<p><strong>Significance:</strong> Accessible to rural consumers | Small claims now viable as travel costs eliminated.</p>`},
+{h:"9. Mediation — Chapter V (ss.72-81)", c:`<p><strong>Consumer Mediation Cells</strong> attached to each District, State & National Commission — s.74. Panel of qualified mediators maintained by each cell.</p>
+<p><strong>Reference to Mediation — s.37:</strong> At first hearing, if Commission sees elements of a settlement, it may direct parties to <em>opt for</em> mediation. <strong>Voluntary — consent of BOTH parties required.</strong></p>
+<p><strong>Process:</strong></p>
+<ul><li>Mediator facilitates discussion — does NOT impose a solution.</li>
+<li>Time limit: <strong>3 months</strong> (extendable by 1 month with consent).</li>
+<li>Settlement reached → Commission passes binding order.</li>
+<li>No settlement → complaint proceeds for regular adjudication.</li>
+<li><strong>Confidential</strong> — nothing said in mediation can be used in proceedings.</li></ul>
+<p><strong>Mediator Qualifications — s.75:</strong> Experience in consumer affairs/law/commerce | Age 35-65 | No conviction for moral turpitude.</p>
+<p><strong>Benefits:</strong> Faster (3 months vs years) | Cheaper | Flexible | Confidential | Preserves business relationship | Binding.</p>`},
+{h:"10. Product Liability — Chapter VI (ss.82-87)", c:`<p><strong>Definition — s.2(34):</strong> Responsibility of product manufacturer/seller/service provider to compensate consumer for harm caused by defective product.</p>
+<p><strong>Liability of Product Manufacturer — s.84 (STRICT LIABILITY):</strong></p>
+<ul><li>Product contains manufacturing defect.</li>
+<li>Product is defective in design.</li>
+<li>Product does not conform to express warranty.</li>
+<li>Product fails to contain adequate instructions for correct use.</li>
+<li>Product fails to contain adequate warnings about incorrect use.</li></ul>
+<p>Manufacturer liable <strong>even without negligence</strong> — s.84(2).</p>
+<p><strong>Liability of Product Seller — s.85 (conditional):</strong> Only liable if exercised substantial control over product | altered/modified it | made independent warranty | manufacturer not identifiable | failed reasonable care in assembling/maintaining.</p>
+<p><strong>Liability of Product Service Provider — s.86:</strong> Faulty service | inadequate instructions | deviation from standard practices.</p>
+<p><strong>Exceptions — s.87:</strong></p>
+<ul><li>Product misused/altered/modified by consumer.</li>
+<li>Defect did not exist when product was put into commerce.</li>
+<li>Consumer was aware of defect before purchase.</li>
+<li>Harm caused due to failure to follow manufacturer's instructions.</li>
+<li>Act of God or third party outside manufacturer's control.</li>
+<li>Product not meant for human use.</li></ul>`},
+{h:"11. Offences & Penalties — Chapter VII", c:`<table class="data"><tr><th>Offence</th><th>Penalty</th></tr>
+<tr><td>Non-compliance with Commission order (s.88)</td><td>1 month–3 years imprisonment + Rs. 25,000–1,00,000 fine</td></tr>
+<tr><td>Adulterated goods causing death (s.89)</td><td>Up to life imprisonment; death penalty in extreme cases</td></tr>
+<tr><td>Spurious goods causing grievous hurt</td><td>Up to 7 years + Rs. 5 lakhs fine</td></tr>
+<tr><td>Spurious goods — misleading (no hurt)</td><td>Up to 2 years + Rs. 1 lakh fine</td></tr>
+<tr><td>Misleading advertisement — 1st offence (s.21)</td><td>Up to Rs. 10 lakhs</td></tr>
+<tr><td>Misleading advertisement — subsequent</td><td>Up to Rs. 50 lakhs</td></tr>
+<tr><td>Endorser prohibition — 1st offence</td><td>Banned for up to 1 year</td></tr>
+<tr><td>Endorser prohibition — subsequent</td><td>Banned for up to 3 years</td></tr></table>
+<p><strong>Adulterated Goods — s.2(1):</strong> Unsafe/substandard; non-conforming to standards; unhygienic; mixed with inferior substances; incorrect weights; damaged/deteriorated.</p>
+<p><strong>Spurious Goods — s.2(43):</strong> Not of nature/substance/quality represented; substituted; falsely labelled.</p>`}
+]}
+];
+
+const MAXIMS = [
+["Injuria Sine Damno","Legal injury without actual damage","Actionable per se"],
+["Damnum Sine Injuria","Actual damage without legal injury","Not actionable"],
+["Ubi jus ibi remedium","Where there is a right, there is a remedy","Foundation of modern tort law"],
+["Ubi remedium ibi jus","Where there is a remedy, there is a right","Old writ system principle"],
+["Qui facit per alium facit per se","He who acts through another acts himself","Vicarious liability"],
+["Respondeat superior","Let the master answer","Master-servant liability"],
+["Res ipsa loquitur","The thing speaks for itself","Presumption of negligence"],
+["Volenti non fit injuria","To one who consents, no injury is done","Consent as defence"],
+["Scienti non fit injuria","To one who merely knows (≠ consent)","Mere knowledge ≠ volenti"],
+["Actio personalis moritur cum persona","A personal action dies with the person","Death extinguishing tortious liability"],
+["Cuius est solum...","Whoever owns soil owns to sky and depths","Trespass to land — airspace"],
+["Sic utere tuo ut alienum non laedas","Use property so as not to harm others","Private nuisance"],
+["Caveat Emptor","Let the buyer beware","Old consumer law rule"],
+["Caveat Venditor","Let the seller beware","Modern consumer law — CPA 2019"],
+["Restitutio in integrum","Restoration to original position","Governing principle of damages"],
+["Quia timet","Because he fears","Preventive injunction"],
+["Salus populi suprema lex","Welfare of people is the supreme law","Defence of necessity"],
+["Qui tacet consentire videtur","He who is silent appears to consent","Acquiescence"],
+["Vis major","A superior or irresistible force","Act of God"],
+["Ex turpi causa non oritur actio","No action arises from an illegal/immoral cause","Plaintiff's own wrong"],
+["Per quod servitium amisit","Whereby he lost the services","Loss of services — family torts"],
+["Bonus paterfamilias","A reasonable and prudent person","Standard of care in negligence"],
+["Ab initio","From the beginning","Trespass ab initio"],
+["Actio per se","Actionable in itself","Assault, Battery, False Imprisonment"],
+];
+
+let activeUnit = 0;
+let showMaxims = false;
+
+function getColor() { return showMaxims ? "#5d4037" : UNITS[activeUnit].color; }
+
+function render() {
+  const tabs = document.getElementById("tabs");
+  const main = document.getElementById("main");
+  tabs.innerHTML = "";
+  UNITS.forEach((u,i) => {
+    const b = document.createElement("button");
+    b.className = "tab" + ((!showMaxims && activeUnit===i) ? " active" : "");
+    b.style.setProperty("--uc", u.color);
+    b.style.color = (!showMaxims && activeUnit===i) ? u.color : "#666";
+    b.textContent = "Unit " + (i+1);
+    b.onclick = () => { activeUnit=i; showMaxims=false; render(); };
+    tabs.appendChild(b);
+  });
+  const mb = document.createElement("button");
+  mb.className = "tab" + (showMaxims ? " active" : "");
+  mb.style.setProperty("--uc","#5d4037");
+  mb.style.color = showMaxims ? "#5d4037" : "#666";
+  mb.textContent = "Latin Maxims";
+  mb.onclick = () => { showMaxims=true; render(); };
+  tabs.appendChild(mb);
+
+  if(showMaxims) {
+    main.innerHTML = `<div class="maxim-title">Important Latin Maxims — All Units</div>
+    <div style="overflow-x:auto"><table class="data">
+    <tr><th>Latin Maxim</th><th>English Meaning</th><th>Legal Topic</th></tr>
+    ${MAXIMS.map(([l,e,t],i)=>`<tr><td style="font-style:italic;font-weight:600;color:#5d4037">${l}</td><td>${e}</td><td style="color:#555">${t}</td></tr>`).join("")}
+    </table></div>`;
+    return;
+  }
+
+  const u = UNITS[activeUnit];
+  let html = `<div class="unit-title" style="background:${u.color}">${u.title}</div>
+  <div class="ctrl">
+    <button class="exp" style="border-color:${u.color};color:${u.color}" onclick="expandAll()">Expand All</button>
+    <button class="col" onclick="collapseAll()">Collapse All</button>
+  </div>`;
+
+  u.sections.forEach((sec,j) => {
+    const id = "sec_"+activeUnit+"_"+j;
+    html += `<div class="section" id="wrap_${id}" style="border-color:#e8e8e8">
+    <button class="sec-head" onclick="toggleSec('${id}','${u.color}')">
+      <span class="title" style="color:${u.color}">${sec.h}</span>
+      <span class="icon" id="icon_${id}" style="color:${u.color}">+</span>
+    </button>
+    <div class="sec-body" id="${id}">${sec.c}</div>
+    </div>`;
+  });
+
+  main.innerHTML = html;
+}
+
+function toggleSec(id, color) {
+  const el = document.getElementById(id);
+  const icon = document.getElementById("icon_"+id);
+  const wrap = document.getElementById("wrap_"+id);
+  if(el.classList.contains("open")) {
+    el.classList.remove("open");
+    icon.textContent="+";
+    wrap.style.borderColor="#e8e8e8";
+  } else {
+    el.classList.add("open");
+    icon.textContent="−";
+    wrap.style.borderColor=color+"66";
+    wrap.querySelector(".sec-head").style.background=color+"0d";
+  }
+}
+
+function expandAll() {
+  const u = UNITS[activeUnit];
+  u.sections.forEach((_,j) => {
+    const id="sec_"+activeUnit+"_"+j;
+    const el=document.getElementById(id);
+    if(el && !el.classList.contains("open")) toggleSec(id, u.color);
+  });
+}
+
+function collapseAll() {
+  const u = UNITS[activeUnit];
+  u.sections.forEach((_,j) => {
+    const id="sec_"+activeUnit+"_"+j;
+    const el=document.getElementById(id);
+    if(el && el.classList.contains("open")) toggleSec(id, u.color);
+  });
+}
+
+render();
+</script>
+</body>
+</html>
